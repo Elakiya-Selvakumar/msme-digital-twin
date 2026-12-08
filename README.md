@@ -2,23 +2,23 @@
 
 ## Problem Statement
 
-Small and medium-sized enterprises (MSMEs) often face unexpected machine failures due to overheating, abnormal vibrations and electrical issues. These failures interrupt production, increase maintenance costs and cause financial losses. Many small industries lack affordable intelligent systems to monitor machine conditions and identify potential failures early.
+Issues such as high temperatures, irregular vibrations and electrical problems may occur in machines. Such problems result in disruptions to business operations and increase repair expenses. Often, small industries do not have an economical smart technology solution that can monitor and analyse machines and warn about possible problems.
 
 ## Description
 
-MSME Digital Twin is an AI-powered machine monitoring and predictive maintenance system designed for small and medium-sized industries. It monitors machine parameters such as temperature, vibration and electrical current to identify abnormal operating conditions and potential machine failures.
+The MSME Digital Twin is a smart digital solution that offers machine monitoring and predictive maintenance. It analyses a machine's temperature, vibrations and electrical current to recognise irregularities and warn about potential problems.
 
-The system provides machine health monitoring, risk-level alerts and AI-based maintenance recommendations with two possible solutions. Managers can compare the estimated maintenance time and cost before selecting a suitable solution. A multilingual voice assistant is also planned to make the system easier to use. The project aims to reduce unexpected machine breakdowns, minimize maintenance costs and improve operational efficiency in MSMEs.
+It includes features such as machine health tracking, risk warnings and AI-based predictive maintenance options. Users can analyse and compare the estimated duration and expenses of each maintenance option to decide on the most suitable solution. Furthermore, a multilingual voice interface is planned to improve usability. This project aims to reduce unexpected machine malfunctions, decrease repair expenses and improve business efficiency.
 
 ## Key Features
 
-- Machine monitoring using temperature, vibration and electrical current data.
-- Detection of abnormal machine conditions and potential faults.
-- Machine health dashboard with risk-level alerts.
-- AI-powered maintenance recommendations with two possible solutions.
-- Estimated maintenance time and cost comparison.
-- Machine-wise fault information and monitoring.
-- Multilingual voice assistant for user interaction.
+- Machine temperature, vibration and electrical current monitoring.
+- Identification of irregular machine behaviour and potential problems.
+- Machine health tracking and risk warnings.
+- AI-based predictive maintenance recommendations.
+- Analysis and comparison of estimated maintenance expenses and time.
+- Machine-specific problem tracking.
+- Multilingual voice interface.
 
 ## Technologies Used
 
@@ -43,8 +43,8 @@ The system provides machine health monitoring, risk-level alerts and AI-based ma
 | GNANA SRUTHIGA K | 7376251CS182 | Frontend Developer |
 | SHARMILA S | 7376251CS400 | Backend Developer |
 | JAYA DHARSHINI V | 7376251CS227 | AI/ML Developer |
-| RAKSITHA B | 7376251CS357 | Testing & Documentation |
-| KANIHA SREE S | 7376251MZ125 | IoT & Sensor Integration |
+| RAKSITHA B | 7376251CS357 | Tester & Documenter |
+| KANIHA SREE S | 7376251MZ125 | IoT & Sensor Integrator |
 
 ## How to Run
 
@@ -54,13 +54,13 @@ The system provides machine health monitoring, risk-level alerts and AI-based ma
    git clone https://github.com/Elakiya-Selvakumar/msme-digital-twin.git
    ```
 
-2. Navigate to the project folder:
+2. Navigate to the project directory:
 
    ```bash
    cd msme-digital-twin
    ```
 
-3. Install the dependencies:
+3. Install the required dependencies:
 
    ```bash
    npm install
@@ -72,4 +72,4 @@ The system provides machine health monitoring, risk-level alerts and AI-based ma
    npm run dev
    ```
 
-5. Open the localhost URL displayed in the terminal in your browser.
+5. Open the localhost URL displayed in the terminal in your web browser.
