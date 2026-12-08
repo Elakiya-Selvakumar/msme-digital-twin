@@ -1,4 +1,4 @@
-# MSME Digital Twin – AI-Powered Machine Monitoring and Predictive Maintenance
+# Digital Twin-Based MSME Enterprise Management Platform
 
 ## Problem Statement
 
